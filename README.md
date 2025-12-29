@@ -47,12 +47,12 @@ library_manager/
 │   └── books.json            # Persistent storage
 │
 ├── logs/
-│   └── library.log           # Application logs (auto-created)
+│   └── library.log           # Application logs 
 │
 ├── main.py                   # Application entry point
 ├── README.md                 # This file
 ├── requirements.txt          # Python dependencies
-└── .gitignore               # Git ignore rules
+└── .gitignore                # Git ignore rules
 ```
 
 ## 🔧 Technical Details
