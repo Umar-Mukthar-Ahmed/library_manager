@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": 1,
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "genre": "Fiction",
+    "year": 1925,
+    "isbn": null,
+    "rating": null,
+    "status": "unread",
+    "added_date": "2025-12-27",
+    "notes": ""
+  },
+  {
+    "id": 2,
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "genre": "Fiction",
+    "year": 1960,
+    "isbn": null,
+    "rating": null,
+    "status": "unread",
+    "added_date": "2025-12-27",
+    "notes": ""
+  },
+  {
+    "id": 3,
+    "title": "Fantastic Mr. Fox",
+    "author": "Roald Dahl",
+    "genre": "Children's Fiction",
+    "year": 1988,
+    "isbn": "9780140328721",
+    "rating": 4.5,
+    "status": "read",
+    "added_date": "2025-12-27",
+    "notes": ""
+  },
+  {
+    "id": 4,
+    "title": "Fundamentals of Computer Programming with C#",
+    "author": "Svetlin Nakov",
+    "genre": "Unknown",
+    "year": 2013,
+    "isbn": "9789544007737",
+    "rating": null,
+    "status": "unread",
+    "added_date": "2025-12-29",
+    "notes": ""
+  }
+]
